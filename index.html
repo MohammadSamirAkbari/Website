@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f7f4">
+  <title>FORMA — Objects for everyday living</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">A little something extra — free delivery on orders over $100 <span>✳</span></div>
+  <header class="site-header">
+    <a class="logo" href="#" aria-label="FORMA home">forma<span>.</span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#shop">Shop</a><a href="#collections">Collections</a><a href="#story">Our story</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn search-toggle" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></button>
+      <button class="icon-btn cart-toggle" aria-label="Open cart"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 13H6L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg><span class="cart-count">0</span></button>
+      <button class="menu-toggle icon-btn" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> Thoughtfully chosen, beautifully made</p>
+        <h1>Make room<br>for <em>better</em><br>things.</h1>
+        <p class="hero-desc">Everyday pieces with a little more intention. Discover considered design for the way you live now.</p>
+        <a class="pill-btn dark-btn" href="#shop">Explore the collection <span>↗</span></a>
+        <div class="hero-note"><span class="note-star">✳</span><span>Good design.<br>Good everyday.</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image"></div>
+        <div class="hero-sticker"><span>THE<br>NEW<br>ESSENTIALS</span><b>✳</b></div>
+        <div class="hero-caption"><span>01 / 03</span><span>Objects that feel like you.</span></div>
+      </div>
+      <div class="hero-side-label">DESIGN FOR DAILY LIFE — EST. 2024</div>
+    </section>
+
+    <section class="ticker" aria-label="Store values"><div class="ticker-track">
+      <span>LESS, BUT BETTER</span><b>✳</b><span>MADE TO BE LIVED IN</span><b>✳</b><span>DETAILS MATTER</span><b>✳</b><span>LESS, BUT BETTER</span><b>✳</b><span>MADE TO BE LIVED IN</span><b>✳</b>
+    </div></section>
+
+    <section class="shop-section section-pad" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE FORMA EDIT</p><h2>Find your <em>favourite.</em></h2></div>
+        <a href="#shop" class="text-link" id="view-all">View all products <span>↗</span></a>
+      </div>
+      <div class="shop-toolbar">
+        <div class="filters" role="group" aria-label="Filter products">
+          <button class="filter active" data-filter="all">All pieces <span>08</span></button>
+          <button class="filter" data-filter="home">Home</button>
+          <button class="filter" data-filter="tech">Tech</button>
+          <button class="filter" data-filter="wear">Wear</button>
+        </div>
+        <label class="sort-wrap">Sort by <select id="sort-select"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></label>
+      </div>
+      <div class="product-grid" id="product-grid"></div>
+    </section>
+
+    <section class="feature-band" id="collections">
+      <div class="feature-image"></div>
+      <div class="feature-copy"><p class="eyebrow">A SLOWER KIND OF SHOPPING</p><h2>Keep what<br>you <em>love.</em></h2><p>We believe the best things aren't the loudest. They're the pieces you reach for, day after day.</p><a href="#shop" class="pill-btn light-btn">Shop the edit <span>↗</span></a><span class="feature-number">02 — THE EVERYDAY EDITION</span></div>
+    </section>
+
+    <section class="values section-pad" id="story">
+      <div class="values-intro"><p class="eyebrow">A NOTE FROM FORMA</p><h2>Thoughtful by<br><em>nature.</em></h2></div>
+      <div class="value-cards">
+        <article><span class="value-icon">✳</span><h3>Considered choices</h3><p>Fewer things, chosen with care. We look for form, function and details that last.</p></article>
+        <article><span class="value-icon">↗</span><h3>Everyday quality</h3><p>Useful objects should feel special. We make the everyday a little more delightful.</p></article>
+        <article><span class="value-icon">○</span><h3>Made for living</h3><p>Not just for looking at. These are pieces to use, enjoy, and make your own.</p></article>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <div><p class="eyebrow">GOOD THINGS, OCCASIONALLY</p><h2>A note worth<br><em>opening.</em></h2></div>
+      <form id="newsletter-form"><label for="email">Join our list for new drops, thoughtful finds and 10% off your first order.</label><div class="email-row"><input id="email" type="email" placeholder="Your email address" required><button aria-label="Subscribe">↗</button></div><small>By subscribing, you agree to receive occasional updates from FORMA.</small></form>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="logo" href="#">forma<span>.</span></a><p>Objects for everyday living.</p><div class="footer-links"><a href="#shop">Shop</a><a href="#story">About</a><a href="mailto:hello@forma.example">Contact</a><a href="#">Instagram ↗</a></div><small>© 2026 FORMA STUDIO. MADE FOR THE EVERYDAY.</small></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-head"><div><p class="eyebrow">YOUR SELECTION</p><h2>Your bag <span id="drawer-count">(0)</span></h2></div><button class="close-drawer" aria-label="Close cart">×</button></div>
+    <div class="cart-items" id="cart-items"><div class="empty-cart"><span>✳</span><h3>A little room for something good.</h3><p>Your bag is currently empty.</p><button class="pill-btn dark-btn continue-shopping">Explore pieces ↗</button></div></div>
+    <div class="cart-bottom"><div class="subtotal"><span>Subtotal</span><strong id="subtotal">$0.00</strong></div><p>Shipping and taxes calculated at checkout.</p><button class="checkout-btn" id="checkout-btn">Continue to checkout <span>↗</span></button><small>Demo store — checkout is not connected.</small></div>
+  </aside>
+
+  <div class="search-panel" id="search-panel"><div class="search-inner"><span>⌕</span><input id="search-input" type="search" placeholder="Search the collection..."><button id="close-search" aria-label="Close search">×</button></div></div>
+  <div class="toast" id="toast">Added to your bag ✳</div>
+  <script src="script.js"></script>
+</body>
+</html>
